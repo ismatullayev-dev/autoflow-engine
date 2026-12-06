@@ -1,18 +1,28 @@
-# AutoFlow Engine v2.0
-AI-assisted Python learning project for Ismatullayev Kamronbek.
-JSON-driven text transformations with validation and execution reports.
-No shell execution or arbitrary code evaluation.
+# AutoFlow Engine V2.0
 
-## Run
-Python 3.10+, standard library only.
+Ismatullayev Kamronbek uchun sun’iy intellekt yordamida tayyorlangan o‘quv loyihasi.
+
+## Loyiha haqida
+
+JSON sozlamalari asosida matnni avtomatik qayta ishlash, almashtirish va takroriy satrlarni olib tashlash.
+
+## Ishga tushirish
+
+Python 3.10+.
+
 ```bash
 python flow_v2.py workflow.example.json input.txt output.txt
+```
+
+## Foydalanish
+Avval input.txt yarating. Chiqish fayli yangi bo‘lishi kerak.
+
+## Fayllar tuzilishi
+flow_config.py — sozlamalar; flow_steps.py — amallar; flow_engine.py — bajarish; flow_report.py — natija; flow_v2.py — terminal dasturi.
+
+## Sinov
+```bash
 python -m unittest discover -v
 ```
-Create input.txt first. Output and JSON report must not already exist.
 
-## Modules
-flow_config.py loads workflow; flow_steps.py implements transformations;
-flow_engine.py runs steps; flow_report.py saves results; flow_v2.py provides CLI;
-test_flow_v2.py tests successful and failing pipelines.
-Original code remains available.
+Avvalgi versiya fayllari saqlangan.
